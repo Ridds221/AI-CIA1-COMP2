@@ -1,0 +1,36 @@
+PS C:\Users\PC\Desktop\Kalvium_Projects\AI-CIA1-COMP2> py greedy_best_first.py
+Initial State
+
+1 2 3
+4 _ 6
+7 5 8
+
+
+Solution Found!
+
+Step 0
+Path Cost g(n) : 0
+Heuristic h(n): 2
+1 2 3
+4 _ 6
+7 5 8
+
+Step 1
+Move : Down
+Path Cost g(n) : 1
+Heuristic h(n): 1
+1 2 3
+4 5 6
+7 _ 8
+
+Step 2
+Move : Right
+Path Cost g(n) : 2
+Heuristic h(n): 0
+1 2 3
+4 5 6
+7 8 _
+
+Total Moves : 2
+Path Cost   : 2
+Nodes Explored : 3
