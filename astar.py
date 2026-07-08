@@ -141,10 +141,10 @@ def a_star(start):
 if __name__ == "__main__":
 
     start_state = (
-        1, 2, 3,
-        4, 0, 6,
-        7, 5, 8
-    )
+    1, 2, 3,
+    4, 5, 6,
+    0, 7, 8
+)
 
     print("Initial State\n")
     print_board(start_state)

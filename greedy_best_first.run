@@ -2,8 +2,8 @@ PS C:\Users\PC\Desktop\Kalvium_Projects\AI-CIA1-COMP2> py greedy_best_first.py
 Initial State
 
 1 2 3
-4 _ 6
-7 5 8
+4 5 6
+_ 7 8
 
 
 Solution Found!
@@ -12,11 +12,11 @@ Step 0
 Path Cost g(n) : 0
 Heuristic h(n): 2
 1 2 3
-4 _ 6
-7 5 8
+4 5 6
+_ 7 8
 
 Step 1
-Move : Down
+Move : Right
 Path Cost g(n) : 1
 Heuristic h(n): 1
 1 2 3

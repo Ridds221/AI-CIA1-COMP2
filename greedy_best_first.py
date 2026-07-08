@@ -1,9 +1,11 @@
 import heapq
 
 
+
 GOAL = (1, 2, 3,
         4, 5, 6,
         7, 8, 0)
+
 
 
 class Node:
@@ -14,8 +16,10 @@ class Node:
         self.g = g
         self.h = manhattan_distance(state)
 
+
     def __lt__(self, other):
         return self.h < other.h
+
 
 
 def manhattan_distance(state):
@@ -35,6 +39,7 @@ def manhattan_distance(state):
         distance += abs(current_row - goal_row) + abs(current_col - goal_col)
 
     return distance
+
 
 
 def get_neighbors(state):
@@ -65,11 +70,13 @@ def get_neighbors(state):
     return neighbors
 
 
+
 def print_board(state):
     for i in range(0, 9, 3):
         row = state[i:i + 3]
         print(" ".join("_" if x == 0 else str(x) for x in row))
     print()
+
 
 
 def reconstruct_path(node):
@@ -80,6 +87,7 @@ def reconstruct_path(node):
         node = node.parent
 
     return path[::-1]
+
 
 
 def greedy_best_first(start):
@@ -136,12 +144,17 @@ def greedy_best_first(start):
     print("No solution found.")
 
 
+
 if __name__ == "__main__":
 
+    # Slightly changed initial state:
+    # 1 2 3
+    # 4 5 6
+    # _ 7 8
     start_state = (
         1, 2, 3,
-        4, 0, 6,
-        7, 5, 8
+        4, 5, 6,
+        0, 7, 8
     )
 
     print("Initial State\n")
